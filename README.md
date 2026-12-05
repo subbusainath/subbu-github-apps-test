@@ -4,6 +4,12 @@ Python, TypeScript, Java, Rust and Go. Each problem is solved once per language,
 with tests beside it, so you can compare how the same idea reads in all five.
 `binary_search` is included as a worked example of the pattern.
 
+## Study notes
+
+One notes file per DSA pattern (how it works, a blueprint for solving problems with it,
+how to spot it, complexity, problems to practise) is in [notes/](notes/README.md).
+Start with the [interview playbook](notes/00-interview-playbook.md).
+
 ## Layout
 
 ```
